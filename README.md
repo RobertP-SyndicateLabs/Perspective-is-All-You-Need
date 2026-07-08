@@ -31,3 +31,5 @@ Perspective_is_All_You_Need_v1.pdf
 
 
 Discussion and constructive criticism are welcome.
+
+Status: This paper is a research proposal introducing a new architectural primitive. The author actively welcomes technical critique, attempted falsification, and independent implementations.
